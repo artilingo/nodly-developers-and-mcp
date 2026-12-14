@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.artilingo/nodly-developers-and-mcp",
+  "name": "link.nodly/mcp",
   "title": "Nodly Remote MCP Server",
   "description": "Smart short links, dynamic QR codes, BioChain storefronts, custom domains & analytics (45 tools).",
   "version": "1.0.0",
