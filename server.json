@@ -1,9 +1,17 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.artilingo/nodly-developers-and-mcp",
-  "title": "Nodly Remote MCP Server & Public API",
-  "description": "Remote Streamable HTTP MCP server (45 tools, OAuth 2.1 PKCE) and Public API documentation for Nodly smart links, dynamic QR codes, BioChain storefronts, custom domains, and analytics.",
+  "title": "Nodly Remote MCP Server",
+  "description": "Smart short links, dynamic QR codes, BioChain storefronts, custom domains & analytics (45 tools).",
   "version": "1.0.0",
+  "websiteUrl": "https://nodly.link/en/docs/mcp",
+  "icons": [
+    {
+      "src": "https://nodly.link/nodly/brand/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/artilingo/nodly-developers-and-mcp",
     "source": "github"
