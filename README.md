@@ -101,6 +101,7 @@ curl -sS -X POST "https://nodly.link/api/public/v1/links" \
 ```text
 nodly-developers-and-mcp/
 ├── README.md
+├── server.json                             # Official MCP Registry remote server manifest
 ├── SECURITY.md
 ├── LICENSE
 ├── openapi/
